@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="mr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rathod Eye and Children's Hospital | Ahilyanagar</title>
+<title>राठोड आय अँड चिल्ड्रन्स हॉस्पिटल | अहिल्यानगर</title>
+<meta name="description" content="राठोड आय अँड चिल्ड्रन्स हॉस्पिटल, सावेडी, अहिल्यानगर — नेत्ररोग व बालरोग तज्ज्ञ सेवा एकाच छताखाली.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="logo.png">
 <style>
 
@@ -30,21 +31,23 @@
   html{scroll-behavior:smooth;}
 
   body{
-    font-family:'Manrope',sans-serif;
+    font-family:'Noto Sans Devanagari','Manrope',sans-serif;
     background:var(--paper);
     color:var(--ink);
-    line-height:1.6;
+    line-height:1.7;
     font-size:16.5px;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
   }
 
   h1,h2,h3,h4{
-    font-family:'Spectral',serif;
+    font-family:'Spectral','Noto Sans Devanagari',serif;
     font-weight:600;
-    line-height:1.15;
+    line-height:1.25;
     color:var(--ink);
   }
+
+  .eng{font-family:'Manrope',sans-serif;}
 
   a{text-decoration:none;color:inherit;}
   ul{list-style:none;}
@@ -59,7 +62,7 @@
 
   .eyebrow{
     font-size:13px;
-    letter-spacing:0.14em;
+    letter-spacing:0.06em;
     text-transform:uppercase;
     font-weight:700;
     color:var(--coral);
@@ -98,6 +101,7 @@
     padding:16px 32px;
     max-width:1200px;
     margin:0 auto;
+    gap:16px;
   }
   .brand{
     display:flex;
@@ -131,7 +135,7 @@
   .nav-links{
     display:flex;
     align-items:center;
-    gap:36px;
+    gap:30px;
   }
   .nav-links a{
     font-weight:600;
@@ -139,6 +143,7 @@
     color:var(--ink);
     position:relative;
     padding:4px 0;
+    white-space:nowrap;
   }
   .nav-links a::after{
     content:"";
@@ -154,6 +159,7 @@
     display:flex;
     align-items:center;
     gap:16px;
+    flex-shrink:0;
   }
   .btn{
     display:inline-flex;
@@ -203,18 +209,18 @@
     align-items:center;
   }
   .hero h1{
-    font-size:clamp(36px,4.8vw,62px);
+    font-size:clamp(32px,4.4vw,54px);
     margin:18px 0 22px;
-    letter-spacing:-0.01em;
+    letter-spacing:-0.005em;
   }
   .hero h1 em{
     font-style:italic;
     color:var(--teal);
   }
   .hero p.lead{
-    font-size:18px;
+    font-size:17.5px;
     color:#3B5B60;
-    max-width:500px;
+    max-width:520px;
     margin-bottom:32px;
   }
   .hero-actions{
@@ -337,7 +343,7 @@
     margin-bottom:56px;
   }
   .section-head h2{
-    font-size:clamp(28px,3.4vw,40px);
+    font-size:clamp(26px,3.2vw,38px);
     margin-top:14px;
   }
   .section-head p{
@@ -421,6 +427,57 @@
   .service-card h3{font-size:19px;margin:16px 0 8px;}
   .service-card p{font-size:14.5px;color:#4C6A6E;}
 
+  /* ===== Why choose us (new) ===== */
+  .why-us{background:var(--paper);}
+  .feature-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+  }
+  .feature-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:34px 26px;
+    text-align:center;
+    box-shadow:var(--shadow);
+    transition:transform .25s ease;
+  }
+  .feature-card:hover{transform:translateY(-6px);}
+  .feature-icon{
+    width:56px;height:56px;
+    border-radius:50%;
+    background:var(--coral-soft);
+    color:var(--coral);
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 18px;
+  }
+  .feature-icon svg{width:26px;height:26px;}
+  .feature-card h3{font-size:18px;margin-bottom:8px;}
+  .feature-card p{font-size:14px;color:#4C6A6E;}
+
+  /* ===== Facilities strip (new) ===== */
+  .facilities{background:var(--paper-alt);}
+  .fac-strip{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+  }
+  .fac-item{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:24px 16px;
+    text-align:center;
+    box-shadow:var(--shadow);
+    transition:transform .25s ease;
+  }
+  .fac-item:hover{transform:translateY(-4px);}
+  .fac-item .fi{width:38px;height:38px;margin:0 auto 12px;color:var(--teal);}
+  .fac-item .fi svg{width:100%;height:100%;}
+  .fac-item h4{font-size:14.5px;margin-bottom:4px;}
+  .fac-item p{font-size:12.5px;color:#4C6A6E;}
+
   /* ===== Team ===== */
   .team-grid{
     display:grid;
@@ -455,8 +512,7 @@
     color:var(--coral);
     font-weight:700;
     font-size:13px;
-    letter-spacing:0.04em;
-    text-transform:uppercase;
+    letter-spacing:0.02em;
     margin:6px 0 14px;
   }
   .team-info p{font-size:14.5px;color:#4C6A6E;}
@@ -482,6 +538,32 @@
     color:var(--teal);
   }
 
+  /* ===== Testimonials (new) ===== */
+  .testimonials{background:var(--paper);}
+  .testi-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .testi-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:28px;
+    box-shadow:var(--shadow);
+  }
+  .testi-stars{color:var(--amber);letter-spacing:2px;margin-bottom:14px;font-size:15px;}
+  .testi-card p.quote{font-size:14.5px;color:var(--ink);margin-bottom:20px;}
+  .testi-person{display:flex;align-items:center;gap:12px;}
+  .testi-avatar{
+    width:42px;height:42px;border-radius:50%;
+    background:var(--teal);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Spectral',serif;font-weight:700;flex-shrink:0;
+  }
+  .testi-person b{font-size:14px;display:block;}
+  .testi-person span{font-size:12px;color:#5B7A7E;}
+
   /* ===== Contact ===== */
   .contact{background:var(--teal-deep);color:#fff;}
   .contact .eyebrow{color:var(--amber);}
@@ -502,7 +584,7 @@
     display:flex;align-items:center;justify-content:center;
   }
   .contact-item .ic svg{width:20px;height:20px;color:var(--amber);}
-  .contact-item h4{color:#fff;font-size:15px;margin-bottom:4px;font-family:'Manrope';font-weight:700;}
+  .contact-item h4{color:#fff;font-size:15px;margin-bottom:4px;font-weight:700;}
   .contact-item p, .contact-item a{color:rgba(255,255,255,0.75);font-size:14.5px;}
   .contact-item a:hover{color:#fff;}
 
@@ -528,7 +610,7 @@
     border:1px solid rgba(255,255,255,0.18);
     background:rgba(255,255,255,0.06);
     color:#fff;
-    font-family:'Manrope';
+    font-family:inherit;
     font-size:14px;
   }
   .contact-form input::placeholder, .contact-form textarea::placeholder{color:rgba(255,255,255,0.5);}
@@ -554,7 +636,7 @@
   .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
   .footer-logo{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(255,255,255,0.25);flex-shrink:0;}
   .footer-brand .brand-text{color:#fff;}
-  footer h4{color:#fff;font-size:14px;margin-bottom:16px;font-family:'Manrope';font-weight:700;}
+  footer h4{color:#fff;font-size:14px;margin-bottom:16px;font-weight:700;}
   footer ul li{margin-bottom:10px;font-size:14px;}
   footer ul li a:hover{color:#fff;}
   .footer-bottom{
@@ -583,6 +665,8 @@
     .hero-photo-frame{max-width:380px;margin:0 auto;}
     .team-grid{grid-template-columns:repeat(2,1fr);}
     .tab-panel.active{grid-template-columns:repeat(2,1fr);}
+    .feature-grid{grid-template-columns:repeat(2,1fr);}
+    .testi-grid{grid-template-columns:repeat(2,1fr);}
     .contact-grid{grid-template-columns:1fr;}
     .footer-grid{grid-template-columns:1fr 1fr;}
     .stats-bar{grid-template-columns:repeat(2,1fr);}
@@ -602,6 +686,9 @@
   @media (max-width: 560px){
     .team-grid{grid-template-columns:1fr;}
     .tab-panel.active{grid-template-columns:1fr;}
+    .feature-grid{grid-template-columns:1fr;}
+    .testi-grid{grid-template-columns:1fr;}
+    .fac-strip{grid-template-columns:repeat(2,1fr);}
     .footer-grid{grid-template-columns:1fr 1fr;gap:28px;}
     .hero{padding:44px 0 56px;}
     .floaty{padding:9px 12px;font-size:11.5px;gap:6px;}
@@ -636,8 +723,8 @@
     margin-bottom:40px;
   }
   .mobile-menu a{
-    font-family:'Spectral',serif;
-    font-size:26px;
+    font-family:'Spectral','Noto Sans Devanagari',serif;
+    font-size:24px;
     padding:14px 0;
     border-bottom:1px solid var(--line);
   }
@@ -656,22 +743,23 @@
 <header>
   <div class="nav">
     <a href="#" class="brand">
-      <img class="brand-mark" src="logo.png" alt="Rathod Eye and Children's Hospital logo">
-      <!-- <div class="brand-text">Rathod Eye &amp;<br>Children's Hospital
-        <span>Ahilyanagar</span>
+      <img class="brand-mark" src="logo.png" alt="राठोड आय अँड चिल्ड्रन्स हॉस्पिटल लोगो">
+      <!-- <div class="brand-text">राठोड आय अँड<br>चिल्ड्रन्स हॉस्पिटल
+        <span>अहिल्यानगर</span>
       </div> -->
     </a>
 
     <nav class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#team">Our Team</a>
-      <a href="#contact">Contact</a>
+      <a href="#services">सेवा</a>
+      <a href="#why">का निवडावे?</a>
+      <a href="#team">आमची टीम</a>
+      <a href="#contact">संपर्क</a>
     </nav>
 
     <div class="nav-cta">
-      <a href="tel:+910000000000" class="btn btn-ghost">Call Now</a>
-      <a href="#contact" class="btn btn-primary">Book Appointment</a>
-      <button class="burger" id="burgerBtn" aria-label="Open menu">
+      <a href="tel:+910000000000" class="btn btn-ghost">कॉल करा</a>
+      <a href="#contact" class="btn btn-primary">अपॉइंटमेंट बुक करा</a>
+      <button class="burger" id="burgerBtn" aria-label="मेनू उघडा">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -679,44 +767,45 @@
 </header>
 
 <div class="mobile-menu" id="mobileMenu">
-  <button class="close-btn" id="closeMenu" aria-label="Close menu">✕</button>
-  <a href="#services" class="m-link">Services</a>
-  <a href="#team" class="m-link">Our Team</a>
-  <a href="#contact" class="m-link">Contact</a>
-  <a href="tel:+910000000000" class="btn btn-primary">Call Now</a>
+  <button class="close-btn" id="closeMenu" aria-label="मेनू बंद करा">✕</button>
+  <a href="#services" class="m-link">सेवा</a>
+  <a href="#why" class="m-link">का निवडावे?</a>
+  <a href="#team" class="m-link">आमची टीम</a>
+  <a href="#contact" class="m-link">संपर्क</a>
+  <a href="tel:+910000000000" class="btn btn-primary">कॉल करा</a>
 </div>
 
 <!-- ===== HERO ===== -->
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Savedi, Ahilyanagar &middot; Maharashtra</p>
-      <h1>Clear sight for every age, <em>gentle care</em> for growing kids.</h1>
-      <p class="lead">Rathod Eye and Children's Hospital brings trusted ophthalmology and pediatric expertise together under one roof — so your whole family's care stays close, careful and connected.</p>
+      <p class="eyebrow">सावेडी, अहिल्यानगर · महाराष्ट्र</p>
+      <h1>प्रत्येक वयासाठी स्पष्ट दृष्टी, वाढत्या मुलांसाठी <em>आपुलकीची काळजी</em>.</h1>
+      <p class="lead">राठोड आय अँड चिल्ड्रन्स हॉस्पिटल विश्वासार्ह नेत्रचिकित्सा आणि बालरोग तज्ज्ञ सेवा एकाच छताखाली आणते — जेणेकरून तुमच्या संपूर्ण कुटुंबाची काळजी जवळून, काळजीपूर्वक आणि सुसंगतपणे घेतली जाईल.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">Book an Appointment</a>
-        <a href="#services" class="btn btn-ghost">Explore Services</a>
+        <a href="#contact" class="btn btn-primary">अपॉइंटमेंट बुक करा</a>
+        <a href="#services" class="btn btn-ghost">सेवा पहा</a>
       </div>
       <div class="rating-badge">
         <span class="stars">★★★★★</span>
         <div>
-          <b>4.9 rating</b><br><small>from 32 Google reviews</small>
+          <b class="eng">4.9 रेटिंग</b><br><small>32 गुगल रिव्ह्यूजवरून</small>
         </div>
       </div>
     </div>
 
     <div class="hero-visual">
       <div class="hero-photo-frame">
-        <img class="hero-photo" src="hospital-exterior.jpg" alt="Rathod Eye and Children's Hospital, Savedi, Ahilyanagar">
-        <div class="hero-photo-caption">Our hospital &middot; Savedi, Ahilyanagar</div>
+        <img class="hero-photo" src="hospital-exterior.jpg" alt="राठोड आय अँड चिल्ड्रन्स हॉस्पिटल, सावेडी, अहिल्यानगर">
+        <div class="hero-photo-caption">आमचे हॉस्पिटल · सावेडी, अहिल्यानगर</div>
       </div>
       <div class="floaty f1">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
-        Eye Care
+        नेत्र सेवा
       </div>
       <div class="floaty f2">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C1 8 3 4 7 4c2 0 4 1 5 3 1-2 3-3 5-3 4 0 6 4 4.5 8-2.5 4.5-9.5 9-9.5 9z"/></svg>
-        Child Care
+        बालसेवा
       </div>
     </div>
   </div>
@@ -724,10 +813,10 @@
 
 <div class="wrap">
   <div class="stats-bar">
-    <div class="stat-item"><div class="num">2<span>+</span></div><div class="lbl">Specialities, One Roof</div></div>
-    <div class="stat-item"><div class="num">4.9<span>★</span></div><div class="lbl">Google Rating</div></div>
-    <div class="stat-item"><div class="num">32<span>+</span></div><div class="lbl">Happy Reviews</div></div>
-    <div class="stat-item"><div class="num">100<span>%</span></div><div class="lbl">Family-First Care</div></div>
+    <div class="stat-item"><div class="num eng">2<span>+</span></div><div class="lbl">स्पेशालिटीज, एकाच छताखाली</div></div>
+    <div class="stat-item"><div class="num eng">4.9<span>★</span></div><div class="lbl">गुगल रेटिंग</div></div>
+    <div class="stat-item"><div class="num eng">32<span>+</span></div><div class="lbl">समाधानी रिव्ह्यूज</div></div>
+    <div class="stat-item"><div class="num eng">100<span>%</span></div><div class="lbl">कुटुंब-केंद्रित काळजी</div></div>
   </div>
 </div>
 
@@ -739,119 +828,199 @@
 <section class="services" id="services">
   <div class="wrap">
     <div class="section-head center">
-      <p class="eyebrow" style="justify-content:center;">What We Treat</p>
-      <h2>Two specialities. One standard of care.</h2>
-      <p>From a toddler's first eye check to a grandparent's cataract surgery, every visit is built around comfort, clarity and clear answers.</p>
+      <p class="eyebrow" style="justify-content:center;">आम्ही काय उपचार करतो</p>
+      <h2>दोन स्पेशालिटीज. एकच दर्जेदार काळजी.</h2>
+      <p>लहान मुलाच्या पहिल्या डोळे तपासणीपासून ते आजी-आजोबांच्या मोतीबिंदू शस्त्रक्रियेपर्यंत, प्रत्येक भेट सोई, स्पष्टता आणि योग्य उत्तरांभोवती आखली आहे.</p>
     </div>
 
     <div style="display:flex;justify-content:center;">
       <div class="tabs" id="tabs">
-        <button class="tab-btn active" data-tab="eye">Eye Care</button>
-        <button class="tab-btn" data-tab="child">Children's Care</button>
+        <button class="tab-btn active" data-tab="eye">नेत्र सेवा</button>
+        <button class="tab-btn" data-tab="child">बालरोग सेवा</button>
       </div>
     </div>
 
     <div class="tab-panels">
       <div class="tab-panel active" id="eye">
         <div class="service-card">
-          <div class="service-photo"><img src="eye-exam.jpg" alt="Optometrist performing a comprehensive eye exam"></div>
+          <div class="service-photo"><img src="eye-exam.jpg" alt="डोळ्यांची सर्वसमावेशक तपासणी"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
           <div class="service-body">
-            <h3>Comprehensive Eye Exams</h3>
-            <p>Full vision and eye-health screening for every age, using precise, comfortable testing methods.</p>
+            <h3>सर्वसमावेशक नेत्र तपासणी</h3>
+            <p>प्रत्येक वयोगटासाठी अचूक व आरामदायी पद्धतींनी संपूर्ण दृष्टी व नेत्र-आरोग्य तपासणी.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="cataract-surgery.jpg" alt="Cataract surgery procedure close-up"></div>
+          <div class="service-photo"><img src="cataract-surgery.jpg" alt="मोतीबिंदू शस्त्रक्रिया प्रक्रिया"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></div>
           <div class="service-body">
-            <h3>Cataract Surgery</h3>
-            <p>Modern, minimally-invasive cataract care with a focus on fast recovery and lasting clarity.</p>
+            <h3>मोतीबिंदू शस्त्रक्रिया</h3>
+            <p>जलद बरे होण्यावर आणि दीर्घकाळ टिकणाऱ्या स्पष्ट दृष्टीवर भर देणारी आधुनिक, कमीत कमी छेदन असलेली उपचार पद्धत.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo icon-only"><img src="eye.png" alt="Squint & Amblyopia"></div>
+          <div class="service-photo icon-only"><img src="eye.png" alt="तिरळेपणा व आळशी डोळा"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l4-10 4 6 4-14 4 18"/></svg></div>
           <div class="service-body">
-            <h3>Squint &amp; Amblyopia</h3>
-            <p>Early detection and correction of squint and lazy-eye conditions in children and adults.</p>
+            <h3>तिरळेपणा व आळशी डोळा</h3>
+            <p>मुले आणि प्रौढांमधील तिरळेपणा व आळशी डोळ्याच्या (Amblyopia) समस्यांचे लवकर निदान व उपचार.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="glaucoma-treatment.jpg" alt="Glaucoma treatment and eye pressure care"></div>
+          <div class="service-photo"><img src="glaucoma-treatment.jpg" alt="काचबिंदू उपचार व नेत्रदाब काळजी"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="10" rx="2"/><circle cx="8" cy="12" r="1.5"/><circle cx="16" cy="12" r="1.5"/></svg></div>
           <div class="service-body">
-            <h3>Glaucoma Management</h3>
-            <p>Ongoing monitoring and treatment plans to protect long-term vision from glaucoma.</p>
+            <h3>काचबिंदू (Glaucoma) व्यवस्थापन</h3>
+            <p>दीर्घकालीन दृष्टीचे रक्षण करण्यासाठी सातत्यपूर्ण देखरेख व उपचार योजना.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo icon-only"><img src="ratina.png" alt="ratina Diabetic Eye Care"></div>
+          <div class="service-photo icon-only"><img src="ratina.png" alt="रेटिना व मधुमेह नेत्र काळजी"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4L4 20"/></svg></div>
           <div class="service-body">
-            <h3>Retina &amp; Diabetic Eye Care</h3>
-            <p>Specialised retina screening and treatment, including diabetic eye complication care.</p>
+            <h3>रेटिना व मधुमेह नेत्र काळजी</h3>
+            <p>मधुमेहामुळे होणाऱ्या नेत्र गुंतागुंतीसह विशेष रेटिना तपासणी व उपचार.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="spectacles-lenses.jpg" alt="Close-up eye with spectacles fitting comparison"></div>
+          <div class="service-photo"><img src="spectacles-lenses.jpg" alt="चष्मा व कॉन्टॅक्ट लेन्स फिटिंग"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M4 12h16"/></svg></div>
           <div class="service-body">
-            <h3>Spectacles &amp; Contact Lenses</h3>
-            <p>Guided fitting for glasses and lenses, matched to lifestyle, age and prescription.</p>
+            <h3>चष्मा व कॉन्टॅक्ट लेन्स</h3>
+            <p>जीवनशैली, वय आणि प्रिस्क्रिप्शननुसार चष्मा व लेन्सची योग्य निवड व फिटिंग.</p>
           </div>
         </div>
       </div>
 
       <div class="tab-panel" id="child">
         <div class="service-card">
-          <div class="service-photo"><img src="newborn-care.jpg" alt="Newborn infant being gently held"></div>
+          <div class="service-photo"><img src="newborn-care.jpg" alt="नवजात बाळाची काळजी"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C1 8 3 4 7 4c2 0 4 1 5 3 1-2 3-3 5-3 4 0 6 4 4.5 8-2.5 4.5-9.5 9-9.5 9z"/></svg></div>
           <div class="service-body">
-            <h3>Newborn &amp; Infant Care</h3>
-            <p>Gentle check-ups and guidance through your baby's earliest, most important weeks.</p>
+            <h3>नवजात व बालक काळजी</h3>
+            <p>तुमच्या बाळाच्या सुरुवातीच्या, सर्वात महत्त्वाच्या आठवड्यांमध्ये आपुलकीची तपासणी व मार्गदर्शन.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="vaccination.jpg" alt="Nurse administering a vaccination"></div>
+          <div class="service-photo"><img src="vaccination.jpg" alt="बालकांचे लसीकरण"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M9 5h6M6 10h12l-1 10H7L6 10z"/></svg></div>
           <div class="service-body">
-            <h3>Vaccination Programs</h3>
-            <p>Complete, on-schedule immunisation tracked carefully from infancy through adolescence.</p>
+            <h3>लसीकरण कार्यक्रम</h3>
+            <p>बालपणापासून किशोरावस्थेपर्यंत काळजीपूर्वक नोंद ठेवलेले संपूर्ण, वेळेवर लसीकरण.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="pediatric-eye-screening.jpg" alt="Doctor performing a child's eye screening"></div>
+          <div class="service-photo"><img src="pediatric-eye-screening.jpg" alt="बालकांची नेत्र तपासणी"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6a3 3 0 100 6 3 3 0 000-6z"/><path d="M5 21a7 7 0 0114 0"/></svg></div>
           <div class="service-body">
-            <h3>Pediatric Eye Screening</h3>
-            <p>Child-friendly vision tests that catch focus and alignment issues early.</p>
+            <h3>बालकांची नेत्र तपासणी</h3>
+            <p>फोकस व डोळ्यांच्या संरेखनातील समस्या लवकर ओळखणाऱ्या मुलांसाठी अनुकूल दृष्टी चाचण्या.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="growth-nutrition.jpg" alt="Tracking a child's growth and nutrition"></div>
+          <div class="service-photo"><img src="growth-nutrition.jpg" alt="बालकांची वाढ व पोषण देखरेख"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h4l2-8 4 16 2-8h4"/></svg></div>
           <div class="service-body">
-            <h3>Growth &amp; Nutrition Tracking</h3>
-            <p>Regular growth monitoring with practical feeding and nutrition guidance for parents.</p>
+            <h3>वाढ व पोषण देखरेख</h3>
+            <p>पालकांसाठी व्यावहारिक आहार व पोषण मार्गदर्शनासह नियमित वाढीची देखरेख.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="fever-care.jpg" alt="Recognising and treating fever symptoms in children"></div>
+          <div class="service-photo"><img src="fever-care.jpg" alt="बालकांमधील ताप व सर्वसामान्य आजार काळजी"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
           <div class="service-body">
-            <h3>Fever &amp; Common Illness Care</h3>
-            <p>Prompt, reassuring treatment for everyday childhood illnesses and infections.</p>
+            <h3>ताप व सर्वसामान्य आजार काळजी</h3>
+            <p>रोजच्या बालपणीच्या आजार व संसर्गांसाठी त्वरित व विश्वासार्ह उपचार.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-photo"><img src="well-child-checkup.jpg" alt="Doctor examining a baby during a well-child checkup"></div>
+          <div class="service-photo"><img src="well-child-checkup.jpg" alt="नियमित बाल आरोग्य तपासणी"></div>
           <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg></div>
           <div class="service-body">
-            <h3>Well-Child Check-ups</h3>
-            <p>Scheduled visits that track development milestones and catch concerns early.</p>
+            <h3>नियमित बाल आरोग्य तपासणी</h3>
+            <p>विकासाचे टप्पे तपासणाऱ्या आणि समस्या लवकर ओळखणाऱ्या नियोजित भेटी.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ring-divider">
+  <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#1C6E76" stroke-width="1.4"/><circle cx="20" cy="20" r="9" stroke="#F0693F" stroke-width="1.4" stroke-dasharray="3 4"/></svg>
+</div>
+
+<!-- ===== WHY CHOOSE US (नवीन विभाग) ===== -->
+<section class="why-us" id="why">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow" style="justify-content:center;">आम्हालाच का निवडावे?</p>
+      <h2>विश्वासाची चार कारणे.</h2>
+      <p>प्रत्येक कुटुंबाला योग्य निदान, वेळेवर उपचार आणि आपुलकीची वागणूक मिळावी, हीच आमची बांधिलकी आहे.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>अनुभवी तज्ज्ञ डॉक्टर</h3>
+        <p>प्रत्येक भेट अनुभवी नेत्र व बालरोग तज्ज्ञांच्या देखरेखीखाली, अचूक निदान व उपचारांसह.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg></div>
+        <h3>आधुनिक उपकरणे व तंत्रज्ञान</h3>
+        <p>अद्ययावत निदान उपकरणांच्या मदतीने अचूक व जलद तपासणी आणि उपचार.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 10-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg></div>
+        <h3>आपुलकीची व निवांत सल्लामसलत</h3>
+        <p>प्रत्येक रुग्णाला वेळ देऊन, घाई न करता शांतपणे समजावून सांगणारी सेवा.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></div>
+        <h3>संपूर्ण कुटुंबासाठी एकच ठिकाण</h3>
+        <p>लहान मुलांपासून आजी-आजोबांपर्यंत, संपूर्ण कुटुंबाची काळजी एकाच छताखाली.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACILITIES (नवीन विभाग) ===== -->
+<section class="facilities" id="facilities">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow" style="justify-content:center;">पायाभूत सुविधा</p>
+      <h2>आधुनिक सुविधा, आपुलकीची सेवा.</h2>
+      <p>रुग्णांच्या सोयीसाठी व सुरक्षिततेसाठी सुसज्ज हॉस्पिटल परिसर.</p>
+    </div>
+    <div class="fac-strip">
+      <div class="fac-item">
+        <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg></div>
+        <h4>आधुनिक OT व परीक्षण कक्ष</h4>
+        <p>स्वच्छ, सुसज्ज शस्त्रक्रिया व तपासणी कक्ष</p>
+      </div>
+      <div class="fac-item">
+        <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4>डिजिटल नेत्र निदान</h4>
+        <p>अद्ययावत डोळे तपासणी उपकरणे</p>
+      </div>
+      <div class="fac-item">
+        <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C1 8 3 4 7 4c2 0 4 1 5 3 1-2 3-3 5-3 4 0 6 4 4.5 8-2.5 4.5-9.5 9-9.5 9z"/></svg></div>
+        <h4>बालस्नेही प्रतीक्षालय</h4>
+        <p>मुलांसाठी आनंददायी वातावरण</p>
+      </div>
+      <div class="fac-item">
+        <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M9 5h6M6 10h12l-1 10H7L6 10z"/></svg></div>
+        <h4>इन-हाऊस फार्मसी</h4>
+        <p>सर्व औषधे एकाच ठिकाणी उपलब्ध</p>
+      </div>
+      <div class="fac-item">
+        <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M6 17V9a6 6 0 1112 0v8"/></svg></div>
+        <h4>सोपे पार्किंग</h4>
+        <p>रुग्णांसाठी मोफत पार्किंग सुविधा</p>
+      </div>
+      <div class="fac-item">
+        <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h4>स्वच्छ व निर्जंतुक वातावरण</h4>
+        <p>रुग्णांच्या सुरक्षिततेला प्राधान्य</p>
       </div>
     </div>
   </div>
@@ -865,39 +1034,80 @@
 <section id="team">
   <div class="wrap">
     <div class="section-head center">
-      <p class="eyebrow" style="justify-content:center;">Meet the Doctors</p>
-      <h2>A team families come back to.</h2>
-      <p>Experienced specialists in ophthalmology and pediatrics, known locally for patient, unhurried consultations.</p>
+      <p class="eyebrow" style="justify-content:center;">डॉक्टरांची ओळख</p>
+      <h2>कुटुंबे पुन्हा पुन्हा येणारी टीम.</h2>
+      <p>नेत्रचिकित्सा व बालरोगशास्त्रातील अनुभवी तज्ज्ञ, संयमी व निवांत सल्लामसलतीसाठी परिसरात प्रसिद्ध.</p>
     </div>
 
     <div class="team-grid">
       <div class="team-card">
         <div class="team-photo">
-          <img src="doctor-ketan.jpg" alt="Dr. Ketan Rathod, Ophthalmologist">
+          <img src="doctor-ketan.jpg" alt="डॉ. केतन राठोड, नेत्रतज्ज्ञ">
         </div>
         <div class="team-info">
-          <h3>Dr. Ketan Rathod</h3>
-          <p class="role">Ophthalmologist &amp; Founder</p>
-          <p>Leads the eye-care unit with a focus on cataract, retina and pediatric vision correction, squint and glaucoma management.</p>
+          <h3>डॉ. केतन राठोड</h3>
+          <p class="role">नेत्रतज्ज्ञ व संस्थापक</p>
+          <p>मोतीबिंदू, रेटिना, बालकांची दृष्टी सुधारणा, तिरळेपणा व काचबिंदू व्यवस्थापनावर भर देत नेत्र-काळजी विभागाचे नेतृत्व करतात.</p>
           <ul class="cred-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Ophthalmologist</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Comprehensive &amp; surgical eye care</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> नेत्रतज्ज्ञ</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> सर्वसमावेशक व शस्त्रक्रियात्मक नेत्र काळजी</li>
           </ul>
         </div>
       </div>
       <div class="team-card">
         <div class="team-photo">
-          <img src="doctor-darshana.jpg" alt="Dr. Darshana Mane Rathod, Consultant Pediatrician">
+          <img src="doctor-darshana.jpg" alt="डॉ. दर्शना माने राठोड, सल्लागार बालरोगतज्ज्ञ">
         </div>
         <div class="team-info">
-          <h3>Dr. Darshana Mane Rathod</h3>
-          <p class="role">Consultant Pediatrician</p>
-          <p>Oversees children's care from newborn check-ups to school-age wellness visits, with special expertise in infant feeding and nutrition.</p>
+          <h3>डॉ. दर्शना माने राठोड</h3>
+          <p class="role">सल्लागार बालरोगतज्ज्ञ</p>
+          <p>नवजात तपासणीपासून शालेय वयातील आरोग्य भेटींपर्यंत बालरुग्ण सेवा सांभाळतात, बालक आहार व पोषणात विशेष तज्ज्ञता.</p>
           <ul class="cred-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> M.D; DNB Paediatrics (Sion, Mumbai)</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> IBCLC &ndash; Lactation Consultant</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Paediatric Nutritionist (NHCA, Singapore)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> <span class="eng">M.D., DNB Paediatrics (Sion, Mumbai)</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> <span class="eng">IBCLC</span> – स्तनपान सल्लागार</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> बालरोग पोषणतज्ज्ञ <span class="eng">(NHCA, Singapore)</span></li>
           </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ring-divider">
+  <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#1C6E76" stroke-width="1.4"/><circle cx="20" cy="20" r="9" stroke="#F0693F" stroke-width="1.4" stroke-dasharray="3 4"/></svg>
+</div>
+
+<!-- ===== TESTIMONIALS (नवीन विभाग) ===== -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow" style="justify-content:center;">रुग्णांचे अनुभव</p>
+      <h2>रुग्णांच्या शब्दांत आमची सेवा.</h2>
+      <p>आमच्यावर विश्वास ठेवणाऱ्या कुटुंबीयांच्या मनःपूर्वक प्रतिक्रिया.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"माझ्या मुलाच्या डोळ्यांच्या तपासणीसाठी आम्ही इथे आलो. डॉक्टरांनी खूप शांतपणे आणि प्रेमाने तपासणी केली."</p>
+        <div class="testi-person">
+          <div class="testi-avatar eng">S</div>
+          <div><b>सोनल पाटील</b><span>पालक</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"मोतीबिंदू शस्त्रक्रियेनंतर माझी दृष्टी खूप सुधारली. संपूर्ण टीम खूप सहकार्य करणारी होती."</p>
+        <div class="testi-person">
+          <div class="testi-avatar eng">R</div>
+          <div><b>रमेश जाधव</b><span>रुग्ण</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"डॉ. दर्शना यांनी माझ्या बाळाच्या आहार व पोषणाबाबत खूप उपयुक्त मार्गदर्शन केले."</p>
+        <div class="testi-person">
+          <div class="testi-avatar eng">P</div>
+          <div><b>प्रियांका शिंदे</b><span>पालक</span></div>
         </div>
       </div>
     </div>
@@ -908,37 +1118,37 @@
 <section class="contact" id="contact">
   <div class="wrap contact-grid">
     <div>
-      <p class="eyebrow">Get In Touch</p>
-      <h2>Visit us or book your slot today.</h2>
+      <p class="eyebrow">संपर्क साधा</p>
+      <h2>आजच भेट द्या किंवा तुमची वेळ बुक करा.</h2>
       <div class="contact-list">
         <div class="contact-item">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 1114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
           <div>
-            <h4>Address</h4>
+            <h4>पत्ता</h4>
             <p>Plot no. 6, 39/1A/2C, Ekveera Chowk road, near Kohinoor Mangal Karyalaya, Savedi, Ahilyanagar, Maharashtra 414003</p>
           </div>
         </div>
         <div class="contact-item">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.4 2.1L8.1 9.7a16 16 0 006.2 6.2l1.2-1.2a2 2 0 012.1-.4c.9.3 1.8.5 2.7.6a2 2 0 011.7 2.1z"/></svg></div>
           <div>
-            <h4>Phone</h4>
-            <a href="tel:+910000000000">+91 00000 00000</a>
+            <h4>फोन</h4>
+            <a href="tel:+910000000000" class="eng">+91 00000 00000</a>
           </div>
         </div>
         <div class="contact-item">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
           <div>
-            <h4>Hours</h4>
-            <p>Mon–Sat: 9:00 AM – 8:00 PM · Sunday: By appointment</p>
+            <h4>वेळ</h4>
+            <p>सोम–शनि: सकाळी ९ ते रात्री ८ · रविवार: अपॉइंटमेंटनुसार</p>
           </div>
         </div>
       </div>
 
-      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! This is a demo form — the hospital team will connect with you soon.');">
-        <input type="text" placeholder="Your name" required>
-        <input type="tel" placeholder="Phone number" required>
-        <textarea placeholder="Tell us what you'd like help with"></textarea>
-        <button class="btn btn-primary" type="submit">Request Appointment</button>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('धन्यवाद! ही डेमो फॉर्म आहे — हॉस्पिटल टीम लवकरच तुमच्याशी संपर्क साधेल.'); this.reset();">
+        <input type="text" placeholder="तुमचे नाव" required>
+        <input type="tel" placeholder="मोबाईल नंबर" required pattern="[0-9]{10}">
+        <textarea placeholder="तुम्हाला कशासाठी मदत हवी आहे ते सांगा"></textarea>
+        <button class="btn btn-primary" type="submit">अपॉइंटमेंटची विनंती करा</button>
       </form>
     </div>
 
@@ -947,7 +1157,7 @@
         src="https://www.google.com/maps?q=Rathod+Eye+and+Children%27s+Hospital+Savedi+Ahilyanagar+Maharashtra+414003&output=embed"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
-        title="Hospital location map">
+        title="हॉस्पिटलचे स्थान दर्शवणारा नकाशा">
       </iframe>
     </div>
   </div>
@@ -959,37 +1169,38 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="logo.png" alt="Rathod Eye and Children's Hospital logo" class="footer-logo">
-          <div class="brand-text">Rathod Eye &amp;<br>Children's Hospital</div>
+          <img src="logo.png" alt="राठोड आय अँड चिल्ड्रन्स हॉस्पिटल लोगो" class="footer-logo">
+          <div class="brand-text">राठोड आय अँड<br>चिल्ड्रन्स हॉस्पिटल</div>
         </div>
-        <p style="font-size:14px;max-width:280px;">Trusted eye and pediatric care for families in Ahilyanagar, Maharashtra — rated 4.9★ by our community.</p>
+        <p style="font-size:14px;max-width:280px;">अहिल्यानगर, महाराष्ट्रातील कुटुंबांसाठी विश्वासार्ह नेत्र व बालरोग काळजी — आमच्या समुदायाकडून 4.9★ रेटिंग.</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h4>एक्सप्लोर</h4>
         <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#team">Our Team</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#services">सेवा</a></li>
+          <li><a href="#why">का निवडावे?</a></li>
+          <li><a href="#team">आमची टीम</a></li>
+          <li><a href="#contact">संपर्क</a></li>
         </ul>
       </div>
       <div>
-        <h4>Services</h4>
+        <h4>सेवा</h4>
         <ul>
-          <li><a href="#services">Eye Care</a></li>
-          <li><a href="#services">Children's Care</a></li>
-          <li><a href="#contact">Book Appointment</a></li>
+          <li><a href="#services">नेत्र सेवा</a></li>
+          <li><a href="#services">बालरोग सेवा</a></li>
+          <li><a href="#contact">अपॉइंटमेंट बुक करा</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4>संपर्क</h4>
         <ul>
-          <li>Savedi, Ahilyanagar, MH 414003</li>
-          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li>सावेडी, अहिल्यानगर, महाराष्ट्र ४१४००३</li>
+          <li><a href="tel:+910000000000" class="eng">+91 00000 00000</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Rathod Eye and Children's Hospital. All rights reserved.</p>
+      <p>© २०२६ राठोड आय अँड चिल्ड्रन्स हॉस्पिटल. सर्व हक्क राखीव.</p>
       <div class="socials">
         <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z"/></svg></a>
         <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
